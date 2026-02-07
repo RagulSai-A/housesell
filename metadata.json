@@ -1,0 +1,9 @@
+
+{
+  "name": "LuxeEstate - Modern Real Estate Platform",
+  "description": "A fully interactive real estate application featuring AI recommendations, interactive property listings, 3D cards, and a comprehensive management dashboard.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
